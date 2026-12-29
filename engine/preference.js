@@ -1,5 +1,5 @@
 // The original bundle contains the BLD teacher. CFOP replaces only its final ranker.
-export const CFOP_SHA='b8cd41c1dbc9f17f4d3c8d93dade8d47ce56782df24b90e4ea663633cedbc296';
+export const CFOP_SHA='504dca4d6ddbba7c98438d5d1dd31bf7445f514fa8e8768333c500bd2a31540d';
 const PARENT_SHA='778b81b385f74ca3890c15064db5664e860ed852ab152ec9663a872b0e72867e';
 const layers=[['net.0.weight',[64,4197]],['net.0.bias',[64]],['net.3.weight',[1,64]]];
 
